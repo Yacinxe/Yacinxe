@@ -1,9 +1,9 @@
 <h1 align="center">Yacine Hadioui </h1>
 
 <p align="center">
- <strong>Étudiant en 3ᵉ année de double licence Mathématiques & Informatique</strong> · Sorbonne Paris Nord<br>
-  🔍 À la recherche d’une <b>alternance</b> en <b>Data Science / Intelligence Artificielle / Machine Learning</b><br>
-  🇸🇪 Actuellement en programme Erasmus+ à <b>Mälardalens University, Suède</b> (janv.–juin 2026)
+  <strong>Étudiant en Master 1 Analyse et Politique Économique (APE)</strong> · parcours Macroéconomie internationale et financiarisation · en alternance<br>
+  🎓 Double licence <b>Mathématiques & Informatique</b> — Sorbonne Paris Nord (2022–2026)<br>
+  🇸🇪 Programme Erasmus+ à <b>Mälardalen University, Suède</b> (janv.–juin 2026)
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 |---|---|
 | **Hi! Paris Hackathon** | **Hi! Paris Hackathon 2024** — Competitive Data/AI challenge (Polytechnique × HEC Paris) |
 | 🎓 **Double BSc** | Mathematics & Computer Science — Sorbonne Paris Nord (2022–2026) |
-| 🇸🇪 **Erasmus+** | AI, Cloud Computing, Methods of Statistical Inference, Computer algebra with applications — Mälardalens University, Sweden |
+| 🇸🇪 **Erasmus+** | AI, Cloud Computing, Methods of Statistical Inference, Computer algebra with applications — Mälardalen University, Sweden (Jan.–Jun. 2026) |
 
 ## 📜 Certifications
 
@@ -90,5 +90,5 @@
 ---
 
 <p align="center">
-  <i>Open to opportunities in Data Science, AI & Machine Learning — let's connect!</i>
+  <i>Interested in Data Science, AI & Machine Learning — let's connect!</i>
 </p>
