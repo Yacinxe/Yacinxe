@@ -1,7 +1,7 @@
 <h1 align="center">Yacine Hadioui </h1>
 
 <p align="center">
-  <strong>Étudiant en Master 1 Analyse et Politique Économique (APE)</strong> · parcours Macroéconomie internationale et financiarisation · en alternance<br>
+  <strong>Étudiant en MSc 1 Data & Management</strong> · EPITA · en alternance<br>
   🎓 Double licence <b>Mathématiques & Informatique</b> — Sorbonne Paris Nord (2022–2026)<br>
   🇸🇪 Programme Erasmus+ à <b>Mälardalen University, Suède</b> (janv.–juin 2026)
 </p>
